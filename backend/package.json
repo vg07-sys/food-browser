@@ -1,0 +1,13 @@
+{
+  "name": "food-browser-backend",
+  "version": "1.0.0",
+  "description": "Sample API for Food Browser",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
